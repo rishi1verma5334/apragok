@@ -196,7 +196,7 @@ const Workshops = () => {
                 </Button>
               </div>
               <p className="text-sm text-muted-foreground">
-                Registration and abstract deadline: 30 November 2026 · Full manuscript deadline: 10 December 2026
+                Registration and abstract submission deadline: 10 December 2026 · Full manuscript submission deadline: 15 December 2026
               </p>
             </div>
           </div>
